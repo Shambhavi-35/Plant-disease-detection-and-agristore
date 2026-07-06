@@ -1,0 +1,233 @@
+{
+  "Apple___apple_scab": {
+    "solution": "Remove infected leaves and ensure proper air circulation.",
+    "pesticide": "Apply Mancozeb or Captan fungicide."
+  },
+  "Apple___black_rot": {
+    "solution": "Prune infected branches and destroy fallen fruits.",
+    "pesticide": "Use Thiophanate-methyl fungicide."
+  },
+  "Apple___cedar_apple_rust": {
+    "solution": "Remove nearby cedar trees if possible.",
+    "pesticide": "Apply Myclobutanil fungicide."
+  },
+  "Apple___healthy": {
+    "solution": "Plant is healthy. Maintain regular care.",
+    "pesticide": "Not required"
+  },
+
+  "Cherry_(including_sour)___healthy": {
+    "solution": "Plant is healthy.",
+    "pesticide": "Not required"
+  },
+  "Cherry_(including_sour)___Powdery_mildew": {
+    "solution": "Remove infected shoots and improve airflow.",
+    "pesticide": "Apply Sulfur-based fungicide."
+  },
+
+  "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot": {
+    "solution": "Rotate crops and avoid overhead irrigation.",
+    "pesticide": "Apply Azoxystrobin fungicide."
+  },
+  "Corn_(maize)___Common_rust_": {
+    "solution": "Use resistant varieties and remove debris.",
+    "pesticide": "Apply Propiconazole."
+  },
+  "Corn_(maize)___healthy": {
+    "solution": "Healthy crop.",
+    "pesticide": "Not required"
+  },
+  "Corn_(maize)___Northern_Leaf_Blight": {
+    "solution": "Remove infected leaves early.",
+    "pesticide": "Apply Mancozeb."
+  },
+
+  "daisy": {
+    "solution": "Plant appears healthy.",
+    "pesticide": "Not required"
+  },
+  "dandelion": {
+    "solution": "Plant appears healthy.",
+    "pesticide": "Not required"
+  },
+  "rose": {
+    "solution": "Monitor for pests and fungal infection.",
+    "pesticide": "Neem oil spray if required."
+  },
+  "sunflower": {
+    "solution": "Ensure proper sunlight and soil drainage.",
+    "pesticide": "Not required"
+  },
+  "tulip": {
+    "solution": "Avoid overwatering.",
+    "pesticide": "Use fungicide only if symptoms appear."
+  },
+
+  "Grape___black_rot": {
+    "solution": "Remove infected berries and improve sunlight exposure.",
+    "pesticide": "Apply Mancozeb or Myclobutanil."
+  },
+  "Grape___Esca_(Black_Measles)": {
+    "solution": "Prune infected vines.",
+    "pesticide": "No effective chemical control."
+  },
+  "Grape___healthy": {
+    "solution": "Healthy vine.",
+    "pesticide": "Not required"
+  },
+  "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)": {
+    "solution": "Remove infected leaves.",
+    "pesticide": "Apply Copper fungicide."
+  },
+
+  "Mango___anthracnose": {
+    "solution": "Prune infected branches and avoid water stagnation.",
+    "pesticide": "Apply Carbendazim."
+  },
+  "Mango___bacterial_canker": {
+    "solution": "Remove infected twigs.",
+    "pesticide": "Apply Copper oxychloride."
+  },
+  "Mango___die_back": {
+    "solution": "Prune affected areas immediately.",
+    "pesticide": "Use Thiophanate-methyl."
+  },
+  "Mango___healthy": {
+    "solution": "Healthy plant.",
+    "pesticide": "Not required"
+  },
+  "Mango___powdery_mildew": {
+    "solution": "Improve air circulation.",
+    "pesticide": "Apply Wettable sulfur."
+  },
+  "Mango__Cutting Weevil": {
+    "solution": "Destroy infested branches.",
+    "pesticide": "Apply Chlorpyrifos."
+  },
+  "Mango__Gall Midge": {
+    "solution": "Remove infested shoots.",
+    "pesticide": "Apply Dimethoate."
+  },
+  "Mango__Sooty Mould": {
+    "solution": "Control aphids and mealybugs.",
+    "pesticide": "Spray Neem oil."
+  },
+
+  "Orange___Haunglongbing_(Citrus_greening)": {
+    "solution": "Remove infected trees immediately.",
+    "pesticide": "Control psyllid vectors."
+  },
+
+  "Peach___bacterial_spot": {
+    "solution": "Avoid overhead irrigation.",
+    "pesticide": "Apply Copper fungicide."
+  },
+  "Peach___healthy": {
+    "solution": "Healthy plant.",
+    "pesticide": "Not required"
+  },
+
+  "Pepper,_bell___Bacterial_spot": {
+    "solution": "Remove infected leaves.",
+    "pesticide": "Apply Copper fungicide."
+  },
+  "Pepper,_bell___healthy": {
+    "solution": "Healthy plant.",
+    "pesticide": "Not required"
+  },
+
+  "Potato___Early_blight": {
+    "solution": "Remove infected foliage.",
+    "pesticide": "Apply Chlorothalonil."
+  },
+  "Potato___healthy": {
+    "solution": "Healthy plant.",
+    "pesticide": "Not required"
+  },
+  "Potato___Late_blight": {
+    "solution": "Destroy infected plants immediately.",
+    "pesticide": "Apply Metalaxyl."
+  },
+
+  "Raspberry___healthy": {
+    "solution": "Healthy plant.",
+    "pesticide": "Not required"
+  },
+
+  "Rice___bacterial_leaf_blight": {
+    "solution": "Use resistant varieties.",
+    "pesticide": "Apply Streptocycline."
+  },
+  "Rice___brown_spot": {
+    "solution": "Maintain balanced nutrients.",
+    "pesticide": "Apply Mancozeb."
+  },
+  "Rice___leaf_smut": {
+    "solution": "Avoid excessive nitrogen fertilizer.",
+    "pesticide": "Apply Copper fungicide."
+  },
+
+  "Soybean___healthy": {
+    "solution": "Healthy crop.",
+    "pesticide": "Not required"
+  },
+
+  "Squash___powdery_mildew": {
+    "solution": "Remove infected leaves.",
+    "pesticide": "Apply Sulfur fungicide."
+  },
+
+  "Blueberry___healthy": {
+    "solution": "Healthy plant.",
+    "pesticide": "Not required"
+  },
+  "Strawberry___healthy": {
+    "solution": "Healthy plant.",
+    "pesticide": "Not required"
+  },
+  "Strawberry___leaf_scorch": {
+    "solution": "Remove infected leaves.",
+    "pesticide": "Apply Copper fungicide."
+  },
+
+  "Tomato___Bacterial_spot": {
+    "solution": "Remove infected plants.",
+    "pesticide": "Apply Copper fungicide."
+  },
+  "Tomato___Early_blight": {
+    "solution": "Remove infected leaves.",
+    "pesticide": "Apply Mancozeb."
+  },
+  "Tomato___healthy": {
+    "solution": "Healthy plant.",
+    "pesticide": "Not required"
+  },
+  "Tomato___late_blight": {
+    "solution": "Destroy infected plants immediately.",
+    "pesticide": "Apply Metalaxyl."
+  },
+  "Tomato___leaf_mold": {
+    "solution": "Improve ventilation.",
+    "pesticide": "Apply Chlorothalonil."
+  },
+  "Tomato___septoria_leaf_spot": {
+    "solution": "Remove infected foliage.",
+    "pesticide": "Apply Copper fungicide."
+  },
+  "Tomato___spider_mites Two-spotted_spider_mite": {
+    "solution": "Wash leaves regularly.",
+    "pesticide": "Apply Abamectin."
+  },
+  "Tomato___Target_Spot": {
+    "solution": "Remove infected leaves.",
+    "pesticide": "Apply Mancozeb."
+  },
+  "Tomato___Tomato_mosaic_virus": {
+    "solution": "Remove infected plants.",
+    "pesticide": "No chemical control."
+  },
+  "Tomato___Tomato_Yellow_Leaf_Curl_Virus": {
+    "solution": "Control whiteflies.",
+    "pesticide": "Apply Imidacloprid."
+  }
+}

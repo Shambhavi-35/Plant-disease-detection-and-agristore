@@ -1,0 +1,24 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="140dp"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="8dp"
+    android:background="@drawable/category_bg">
+
+    <ImageView
+        android:id="@+id/imgTrending"
+        android:layout_width="match_parent"
+        android:layout_height="90dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/sample_product" />
+
+    <TextView
+        android:id="@+id/tvTrendingName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Demo Product"
+        android:textStyle="bold"
+        android:layout_marginTop="6dp"
+        android:textSize="14sp" />
+
+</LinearLayout>

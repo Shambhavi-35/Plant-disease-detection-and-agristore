@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F0F4F8"> <!-- Soft, cool background for contrast -->
+
+    <!-- Map/Background Area -->
+    <ImageView
+        android:id="@+id/mapImage"
+        android:layout_width="match_parent"
+        android:layout_height="480dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/googlemap"
+        android:background="#AABBDD"
+        android:contentDescription="Map Background" />
+
+    <!-- Pin Marker (Centered visually on the map area) -->
+    <ImageView
+        android:id="@+id/pinMarker"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="210dp"
+        android:translationY="-25dp"
+        android:src="@drawable/ic_location_pin"
+        app:tint="#D32F2F"
+        android:contentDescription="Location Pin" />
+
+    <!-- Information Card (Floating Bottom Sheet Style) -->
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginBottom="24dp"
+        app:cardCornerRadius="20dp"
+        app:cardElevation="12dp"
+        app:cardBackgroundColor="@android:color/white">
+
+        <!-- Original Info Layout Content -->
+        <LinearLayout
+            android:id="@+id/infoLayout"
+            android:layout_width="match_parent"
+            android:layout_height="328dp"
+            android:orientation="vertical"
+            android:padding="24dp">
+
+            <!-- Address TextView -->
+            <TextView
+                android:id="@+id/tvCurrentAddress"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                android:drawableLeft="@drawable/ic_location_pin"
+                android:drawablePadding="12dp"
+                android:fontFamily="sans-serif-medium"
+                android:paddingVertical="8dp"
+                android:text="Detecting location..."
+                android:textColor="#333333"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <!-- Refresh Location Button (Secondary Action) -->
+            <Button
+                android:id="@+id/btn_refresh_location"
+                style="@style/Widget.AppCompat.Button.Borderless"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:layout_marginBottom="12dp"
+                android:backgroundTint="#90A4AE"
+                android:elevation="0dp"
+                android:text="Refresh Location"
+                android:textColor="@android:color/black"
+                android:textSize="16sp"
+                app:cornerRadius="12dp" />
+
+            <!-- Proceed to Payment Button (Primary Action) -->
+            <Button
+                android:id="@+id/btn_proceed_payment"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:backgroundTint="#00C853"
+                android:elevation="6dp"
+                android:fontFamily="sans-serif-bold"
+                android:text="Proceed to Payment"
+                android:textColor="@android:color/white"
+                android:textSize="18sp"
+                app:cornerRadius="12dp" />
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+</RelativeLayout>

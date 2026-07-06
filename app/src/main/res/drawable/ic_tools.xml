@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Simple tools icon (wrench and screwdriver) -->
+    <path
+        android:fillColor="#FF9800"
+        android:pathData="M14.7,4.3l5,5c0.39,0.39 0.39,1.02 0,1.41l-2.34,2.34c-0.39,0.39 -1.02,0.39 -1.41,0l-5,-5c-0.39,-0.39 -0.39,-1.02 0,-1.41l2.34,-2.34c0.39,-0.39 1.02,-0.39 1.41,0zM3,17v4h4l11,-11 -4,-4L3,17z"/>
+</vector>

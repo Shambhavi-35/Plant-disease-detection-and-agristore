@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="img_product" type="id" />
+    <item name="tv_product_title" type="id" />
+    <item name="tv_price" type="id" />
+    <item name="product_detail_root" type="id" />
+    <item name="card_product_image" type="id" />
+    <item name="iv_favorite" type="id" />
+    <item name="ll_rating" type="id" />
+    <item name="ratingBar" type="id" />
+    <item name="tv_reviews" type="id" />
+    <item name="tv_mrp" type="id" />
+    <item name="ll_quantity" type="id" />
+    <item name="btn_decrease" type="id" />
+    <item name="tv_quantity" type="id" />
+    <item name="btn_increase" type="id" />
+    <item name="spinner_unit" type="id" />
+    <item name="ll_buttons" type="id" />
+    <item name="btn_add_to_cart" type="id" />
+    <item name="btn_buy_now" type="id" />
+    <item name="divider1" type="id" />
+    <item name="tv_desc_label" type="id" />
+    <item name="tv_description" type="id" />
+    <item name="ll_seller" type="id" />
+    <item name="img_seller" type="id" />
+    <item name="tv_seller_name" type="id" />
+    <item name="tv_seller_location" type="id" />
+    <item name="tv_shipping" type="id" />
+    <item name="tv_related_label" type="id" />
+    <item name="rv_related" type="id" />
+    <item name="tv_pay_title" type="id" />
+    <item name="rg_payment" type="id" />
+    <item name="rb_demo_card" type="id" />
+    <item name="rb_demo_upi" type="id" />
+    <item name="tv_address_shown" type="id" />
+    <item name="tvRecentActivity" type="id" />
+    <item name="tvDatabaseCount" type="id" />
+    <item name="tvMemberSince" type="id" />
+    <item name="recentDetectionsContainer" type="id" />
+</resources>

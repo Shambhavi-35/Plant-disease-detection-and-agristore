@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "986959586245",
+    "project_id": "plantdiseasedetection-bda3d",
+    "storage_bucket": "plantdiseasedetection-bda3d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:986959586245:android:8d321ac553ec9a56e8a1ac",
+        "android_client_info": {
+          "package_name": "com.example.plantdiseasedetection"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD6ADMuG0QTDIXZSF1IZq3QNsOksCfosKQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

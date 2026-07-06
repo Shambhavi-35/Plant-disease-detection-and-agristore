@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="120dp"
+    android:layout_height="120dp"
+    android:orientation="vertical"
+    android:padding="8dp"
+    android:background="@drawable/related_product_bg"
+    android:gravity="center">
+
+    <ImageView
+        android:id="@+id/img_related"
+        android:layout_width="match_parent"
+        android:layout_height="80dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/ic_sample_crop"/>
+
+    <TextView
+        android:id="@+id/tv_related_name"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Product Name"
+        android:textColor="@color/black"
+        android:textStyle="bold"
+        android:textSize="12sp"
+        android:gravity="center"
+        android:layout_marginTop="4dp"/>
+
+    <TextView
+        android:id="@+id/tv_related_price"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="₹ 500"
+        android:textColor="@color/black"
+        android:textSize="12sp"
+        android:gravity="center"/>
+
+</LinearLayout>

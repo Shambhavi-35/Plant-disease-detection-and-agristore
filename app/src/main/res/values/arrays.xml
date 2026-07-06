@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="units_array" >
+            <item>1 kg</item>
+            <item>5 kg</item>
+            <item>10 kg</item>
+    </string-array>
+
+</resources>
